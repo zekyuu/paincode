@@ -1,0 +1,16 @@
+# Generated analysis datasets, tables and figures. The source data providers'
+# terms do not authorize redistribution of participant-level derived data.
+Output/*
+!Output/.gitkeep
+
+# Stata
+*.log
+*.smcl
+*.stpr
+*.stso
+*.ster
+*.dta.lock
+# R
+.Rhistory
+.RData
+.Rproj.user/
